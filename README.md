@@ -4,8 +4,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=timeGradient&section=header&reversal=false&text=Arpan+Anand&textBg=false&fontSize=49&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Computer+Science+Undergraduate+%7C+Python+Backend+Developer&descSize=17&descAlign=50&descAlignY=67" alt="Arpan Anand — Python Backend Developer" />
 
-<img src="./assets/profile.jpg" width="140" alt="Arpan Anand" />
-
 <h3>Python Backend Development · Data Analytics · Machine Learning</h3>
 
 <a href="[https://www.linkedin.com/in/arpan-anand-2241a2321/](https://www.linkedin.com/in/arpan-anand-2241a2321?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
@@ -128,20 +126,20 @@ A web application for exploring market demand, competitors, customer pain points
 
 <div align="center">
 
-<img src="https://img.shields.io/github/repos/Arpananand01?label=Total%20Public%20Repos&style=for-the-badge&color=2563eb&logo=github" alt="Total public repositories" />
-
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arpananand01&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arpananand01&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&show=prs_merged,prs_merged_percentage" alt="GitHub statistics" />
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arpananand01&layout=compact&theme=github_dark&hide_border=true" alt="Most-used languages" />
+
 
 <br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=Arpananand01&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
-### Contribution Graph
+<!-- ### Contribution Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arpananand01&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arpananand01&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" /> -->
 
 </div>
 
@@ -151,8 +149,12 @@ A web application for exploring market demand, competitors, customer pain points
 
 I'm interested in software development internships, backend projects, and open-source collaboration.
 
-<a href="https://www.linkedin.com/in/arpan-anand-2241a2321/">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+<a href="[https://www.linkedin.com/in/arpan-anand-2241a2321/](https://www.linkedin.com/in/arpan-anand-2241a2321?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:arpananand011@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <!-- ==================== FOOTER ==================== -->
