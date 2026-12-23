@@ -159,4 +159,4 @@ I'm interested in software development internships, backend projects, and open-s
 
 <!-- ==================== FOOTER ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&height=220&color=timeAuto&section=footer&reversal=true&textBg=false&fontSize=49&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=17&descAlign=50&descAlignY=67" alt="" />
