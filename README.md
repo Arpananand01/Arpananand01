@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=230&section=header&text=Arpan%20Anand&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Undergraduate%20%7C%20Python%20Backend%20Developer&descSize=17&descAlignY=58" alt="Arpan Anand — Python Backend Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=230&section=header&text=Arpan%20Anand&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Undergraduate%20%7C%20Python%20Backend%20Developer&descSize=17&descAlignY=58" alt="Arpan Anand — Python Backend Developer" />](https://capsule-render.vercel.app/api?type=venom&height=220&color=timeGradient&section=header&reversal=false&text=Arpan+Anand&textBg=false&fontSize=49&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Computer+Science+Undergraduate+%7C+Python+Backend+Developer&descSize=17&descAlign=50&descAlignY=67)
 
 <img src="./assets/profile.jpg" width="140" alt="Arpan Anand" />
 
